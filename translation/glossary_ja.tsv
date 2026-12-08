@@ -1,0 +1,23 @@
+# 用語集（英語<TAB>訳語<TAB>メモ）。英語の原文にこの語があるのに、訳文に訳語がない項目を consistency_report.txt に出す。
+# 英語は大文字小文字を区別しない（単語の境界で照合）。訳語は | で区切ると「どれかがあればよい」。
+Titan Soul	タイタンソウル|タイタンの魂	作品名・称号はタイタンソウル、魂そのものはタイタンの魂
+Titans	タイタン
+Titan	タイタン
+Guardian	守護者
+Truth	真理	TRUTH モード（真理モード）も同じ
+Soul	魂|ソウル
+Gate	門
+Sealed Gate	封印された門
+Iron Mode	アイアンモード
+Hard Mode	ハードモード
+No Roll mode	ノーロールモード
+Knight	騎士
+Eye Cube	アイキューブ
+Sludge	スラッジ
+Arrow	矢
+Roll	ロール|転が	名詞・設定項目はロール、動作は「転がる」
+Run	走
+Gol-Qayin	ゴル・カイン
+Slay	倒す|殺
+Kill	倒す|殺
+Beat the game	クリア

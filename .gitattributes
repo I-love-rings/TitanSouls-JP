@@ -1,0 +1,4 @@
+*.diff binary
+*.ttf binary
+*.png binary
+*.tsv text eol=lf
